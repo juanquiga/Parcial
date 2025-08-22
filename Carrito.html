@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="Estilo.css">
+    <script src="Carrito.js" defer></script>
+  </head>
+  <body class="Carrito">
+
+<header>
+  <nav>
+    <ul class="menubotones">
+      <li><a href="Menu.html" class="btn">Inicio</a></li>
+      <li><a href="Sobrenosotros.html" class="btn">Sobre Nosotros</a></li>
+      <li><a href="Categoria.html" class="btn">Productos</a></li>
+      <li><a href="Fundadores.html" class="btn">Fundadores</a></li>
+    </ul>
+  </nav>
+</header>
+   <main>
+  <section class="sobre-tienda">
+    <h1>Carrito de compras </h1>
+
+    
+  <div class="producto">
+    <div>
+      <div class="nombre">Chips</div>
+      <img src="chips.jpg" alt="Galleta Chips">
+    </div>
+    <div class="info">
+      <div class="cantidad">
+        <button onclick="cambiarCantidad('chips', -1)">-</button>
+        <span id="chips">0</span>
+        <button onclick="cambiarCantidad('chips', 1)">+</button>
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="producto">
+    <div>
+      <div class="nombre">Red Velvet</div>
+      <img src="redvelt.jpg" alt="Galleta Red Velvet">
+    </div>
+    <div class="info">
+      <div class="cantidad">
+        <button onclick="cambiarCantidad('redvelvet', -1)">-</button>
+        <span id="redvelvet">0</span>
+        <button onclick="cambiarCantidad('redvelvet', 1)">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="producto">
+    <div>
+      <div class="nombre">M&M</div>
+      <img src="m&m.jpg" alt="Galleta M&M">
+    </div>
+    <div class="info">
+      <div class="cantidad">
+        <button onclick="cambiarCantidad('mm', -1)">-</button>
+        <span id="mm">0</span>
+        <button onclick="cambiarCantidad('mm', 1)">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="producto">
+    <div>
+      <div class="nombre">Oreo</div>
+      <img src="oreo.jpg" alt="Galleta Oreo">
+    </div>
+    <div class="info">
+      <div class="cantidad">
+        <button onclick="cambiarCantidad('oreo', -1)">-</button>
+        <span id="oreo">0</span>
+        <button onclick="cambiarCantidad('oreo', 1)">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="finalizar">
+  <button onclick="finalizarCompra()">Finalizar Compra</button>
+  <button onclick="vaciarCarrito()">Vaciar Carrito</button>
+  </div>
+
+        
+      </div>
+  </section>
+</main>
+    </body>
+</html>
